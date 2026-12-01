@@ -20,7 +20,8 @@
               "crypto",
               "revolut",
               "usd-account",
-              "ai-training-websites"
+              "ai-training-websites",
+              "yara-payment-link"
             ]
           }
         ]
