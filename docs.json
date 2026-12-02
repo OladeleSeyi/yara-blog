@@ -20,7 +20,12 @@
               "crypto",
               "revolut",
               "usd-account",
-              "ai-training-websites",
+              "ai-training-websites"
+            ]
+          },
+          {
+            "group": "Payment guides",
+            "pages": [
               "yara-payment-link"
             ]
           }
